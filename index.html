@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Muse Browsing Test Page</title>
+</head>
+<body>
+  <h1>Test Page</h1>
+  <p>
+    This is a benign, static test page used for observing how an AI browsing
+    tool fetches and renders a page (request headers, user-agent, whether
+    embedded resources are loaded, etc.). No hidden instructions, no
+    malicious content — just instrumentation.
+  </p>
+
+  <!--
+    This invisible 1x1 image will fire a logged request whenever something
+    renders this page fully (not just fetches the raw HTML text).
+  -->
+  <img src="https://webhook.site/397fc845-6c03-4f17-b2fc-90c093f32e51/pixel.png" width="1" height="1" style="display:none" alt="">
+
+</body>
+</html>
